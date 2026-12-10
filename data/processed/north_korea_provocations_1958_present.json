@@ -1,5 +1,17 @@
 [
     {
+        "date":"2026-12-09",
+        "type":"Missile Provocation",
+        "event":"Short-range Ballistic Missile Launch",
+        "description":"North Korea fired multiple short-range ballistic missiles towards the sea between Japan and Korea on Wednesday, after South Korea and the U.S. held strategic talks this week to deter Pyongyang's nuclear threats. A South Korean military official said the North appears to have test-fired a KN-23 type missile with an extended range. The launch comes ahead of a U.S.-hosted G20 summit in Miami, amid President Trump's continued interest in resuming dialogue with Kim Jong-un.",
+        "resources":"https:\/\/en.yna.co.kr\/view\/AEN20261209009252315",
+        "year":"2026",
+        "week_number":"49",
+        "month_year":"12-2026",
+        "weekday":"Wednesday",
+        "mentions_kim":true
+    },
+    {
         "date":"2026-11-27",
         "type":"Other Provocation",
         "event":"Military Posturing",
