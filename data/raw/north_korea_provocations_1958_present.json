@@ -1,5 +1,12 @@
 [
     {
+        "date":"2026-12-10",
+        "type":"Missile Provocation",
+        "event":"Short-range Ballistic Missile Launch",
+        "description":"North Korea fired multiple short-range ballistic missiles on Thursday from an area near Pyongyang at around 4 p.m. (2 a.m. ET), South Korea's Joint Chiefs of Staff said. This came a day after Pyongyang launched ballistic missiles toward the sea off its east coast. Seoul's Defense Ministry said the missiles flew more than 560 miles, and Japan's coast guard said a projectile believed to be a North Korean ballistic missile had already fallen.",
+        "resources":"https:\/\/www.nbcnews.com\/world\/asia\/north-korea-fires-short-range-ballistic-missiles-second-straight-day-rcna613859"
+    },
+    {
         "date":"2026-12-09",
         "type":"Missile Provocation",
         "event":"Short-range Ballistic Missile Launch",
