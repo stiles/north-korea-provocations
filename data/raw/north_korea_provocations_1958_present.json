@@ -1,5 +1,12 @@
 [
     {
+        "date":"2026-12-15",
+        "type":"Other Provocation",
+        "event":"Nuclear Facility Visit",
+        "description":"Kim Jong-un visited a nuclear weapons base on December 14 to inspect the operational readiness of nuclear forces, including emergency combat units and the integrated nuclear management system, ahead of the U.S.-China summit. The visit coincided with the completion of an annual review of North Korea\u2019s nuclear sector and appeared intended to rule out denuclearization as a basis for diplomacy. Pyongyang also rejected IAEA Director-General Rafael Grossi\u2019s assessment of its nuclear activities without disclosing its actual arsenal size and warned Japan that sites deploying long-range offensive weapons could be designated as important targets, following Japan\u2019s deployment of long-range missiles in Hokkaido.",
+        "resources":"https:\/\/www.koreajoongangdaily.com\/korea\/kim-jongun-visits-nuclear-weapons-base-in-apparent-show-of-resolve-ahead-of-uschina-summit\/13024315"
+    },
+    {
         "date":"2026-12-10",
         "type":"Missile Provocation",
         "event":"Short-range Ballistic Missile Launch",
