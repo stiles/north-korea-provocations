@@ -1,6 +1,13 @@
 [
     {
-        "date":"2026-12-15",
+        "date":"2026-12-26",
+        "type":"Missile Provocation",
+        "event":"Short-range Ballistic Missile Launch",
+        "description":"North Korea fired multiple projectiles, including short-range ballistic missiles believed to be KN-23 type, toward the Yellow Sea, according to South Korea's Joint Chiefs of Staff (JCS). The JCS detected the launch from the Jongju area of North Phyongan Province at around 4:20 p.m. and said it has stepped up surveillance for possible additional launches while sharing information with the United States and Japan. The launch came shortly after Cheong Wa Dae announced that President Lee Jae Myung and U.S. President Donald Trump will meet in Florida on Friday.",
+        "resources":"https:\/\/en.yna.co.kr\/view\/AEN20261209009151315"
+    },
+    {
+        "date":"2026-12-14",
         "type":"Other Provocation",
         "event":"Nuclear Facility Visit",
         "description":"Kim Jong-un visited a nuclear weapons base on December 14 to inspect the operational readiness of nuclear forces, including emergency combat units and the integrated nuclear management system, ahead of the U.S.-China summit. The visit coincided with the completion of an annual review of North Korea\u2019s nuclear sector and appeared intended to rule out denuclearization as a basis for diplomacy. Pyongyang also rejected IAEA Director-General Rafael Grossi\u2019s assessment of its nuclear activities without disclosing its actual arsenal size and warned Japan that sites deploying long-range offensive weapons could be designated as important targets, following Japan\u2019s deployment of long-range missiles in Hokkaido.",
